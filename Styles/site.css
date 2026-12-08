@@ -743,20 +743,6 @@ a:hover {
   font-size: var(--step--1);
 }
 
-.recognition {
-  margin-top: 2rem;
-  padding: 1.25rem 1.5rem;
-  border: 1px solid rgb(255 255 255 / 0.24);
-  border-radius: var(--radius);
-  color: var(--on-dark-soft);
-}
-
-.recognition strong {
-  display: block;
-  color: var(--white);
-  font-size: var(--step-1);
-}
-
 /* Lists of things we do and cover */
 
 .pillar-list {
