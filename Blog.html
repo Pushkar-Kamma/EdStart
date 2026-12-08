@@ -3,116 +3,273 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Articles</title>
-  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;600&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="Styles/Blog.css">
-  <link rel="icon" href="favicon.png" type="image/x-icon">
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-FMWZY0BXZG"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+  <title>Guides | EdStart</title>
+  <meta name="description" content="Free, plain-language guides to Washington school options, from middle school math to Running Start, with links to official sources.">
+  <link rel="icon" href="favicon1.png" type="image/png">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,400..700;1,400..700&family=Besley:ital,wght@0,500..800;1,500..700&display=swap">
+  <link rel="stylesheet" href="Styles/site.css">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FMWZY0BXZG"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
 
-  gtag('config', 'G-FMWZY0BXZG');
-</script>
+    gtag('config', 'G-FMWZY0BXZG');
+  </script>
+  <script src="site.js" defer></script>
 </head>
 <body>
-  <!-- Navbar Section -->   
-  <header class="navbar">
-    <div class="navbar-container">
-        <div class="edlogo">
-            <a href="index.html"><img src="favicon.png" alt="EdStart Logo" /></a>
-            <a href="index.html" class="logo-text">
-              <span class="ed"><b>Ed</b></span><span class="start">Start</span>
-            </a>
-        </div>
-        
-        <nav>
-          <ul class="nav-links">
-            <li><a href="About.html">Mission</a></li>
-            <li><a href="Event.html">Webinars</a></li>
-            
-            <li><a href="Blog.html">Articles</a></li>
-            <li><a href="Involved.html">Join Us</a></li>
-          </ul>
-        </nav>
-      </div>
-      
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <img src="favicon.png" alt="" width="40" height="40">
+        <span class="brand-name"><span class="brand-ed">Ed</span>Start</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="Blog.html" aria-current="page">Guides</a></li>
+          <li><a href="Event.html">Webinars</a></li>
+          <li><a href="About.html">About</a></li>
+          <li><a href="Involved.html">Contact</a></li>
+        </ul>
+        <a class="btn btn-small" href="Involved.html#advising">Request advising</a>
+      </nav>
+    </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="hero">
-    <div class="hero-content">
-        <h1 data-aos="zoom-in" data-aos-duration="500"><b><Span class="accent">Our </Span> Articles</b></h1>
-      <h2 data-aos="zoom-in" data-aos-duration="500" data-aos-delay="100"><span class="highlight">Insights</span> and <span class="highlight">information</span></h2>
-      
-    </div>
-  </section>
-
-  <!-- Blog Posts Section -->
-  <section class="blog-posts">
-    <h2 data-aos="fade-up" data-aos-duration="500">Latest Articles</h2>
-    <div class="posts-container">
-      <a href="Articles/how-us-schools-work.html" style="text-decoration: none; color: inherit;">
-        <article class="post" data-aos="fade-up" data-aos-duration="500">
-          <h3>How U.S. Schools Work</h3>
-          <p class="post-summary">Understand credits, schedules, and key supports in Washington middle and high schools.</p>
-          <p class="post-date">Published: October 10, 2025</p>
-        </article>
-      </a>
-
-      <a href="Articles/choice-option-schools.html" style="text-decoration: none; color: inherit;">
-        <article class="post" data-aos="fade-up" data-aos-duration="500" data-aos-delay="100">
-          <h3>Choice &amp; Option Schools</h3>
-          <p class="post-summary">See LWSD and Bellevue choice themes, lottery steps, timelines, and transportation tips.</p>
-          <p class="post-date">Published: September 24, 2025</p>
-        </article>
-      </a>
-
-      <a href="Articles/extracurriculars.html" style="text-decoration: none; color: inherit;">
-        <article class="post" data-aos="fade-up" data-aos-duration="500" data-aos-delay="100">
-          <h3>Extracurriculars Guide</h3>
-          <p class="post-summary">Find advice for picking activities, balancing time, and tapping local programs.</p>
-          <p class="post-date">Published: September 5, 2025</p>
-        </article>
-      </a>
-<!--
-      <a href="Articles/ap-ib-cambridge.html" style="text-decoration: none; color: inherit;">
-        <article class="post" data-aos="fade-up" data-aos-duration="500" data-aos-delay="100">
-          <h3>AP, IB, or Cambridge?</h3>
-          <p class="post-summary">Compare advanced programs, costs, workload, and credit pathways to choose your fit.</p>
-          <p class="post-date">Published: August 12, 2025</p>
-        </article>
-      </a>
--->
-      <a href="Articles/wa-graduation.html" style="text-decoration: none; color: inherit;">
-        <article class="post" data-aos="fade-up" data-aos-duration="500" data-aos-delay="100">
-          <h3>Washington Graduation Guide</h3>
-          <p class="post-summary">Track Core 24 credits, pathway options, and district tips to stay on course to graduate.</p>
-          <p class="post-date">Published: July 8, 2025</p>
-        </article>
-      </a>
-    </div>
-  </section>
-
-  <footer>
-    <div class="footer-container">
-      <div class="social-icons">
-        <a href="https://www.instagram.com/edstart_usa/"><img src="instagram.png" alt="Instagram"></a>
-        <a href="https://www.youtube.com/channel/UCXeUFy6_NJO47eX6FBLMARg"><img src="youtube.png" alt="YouTube"></a>
+  <main id="main">
+    <section class="page-head" aria-labelledby="page-title">
+      <div class="wrap">
+        <h1 id="page-title">Guides</h1>
+        <p class="lede">Free, self-paced guides for Washington families. Each one explains an option in plain language and links to official pages so you can check the details yourself.</p>
+        <ul class="jump" aria-label="Guide topics">
+          <li><a href="#planning" data-line="planning">Course Planning</a></li>
+          <li><a href="#pathways" data-line="pathways">Academic Pathways</a></li>
+          <li><a href="#activities" data-line="activities">Testing &amp; Extracurriculars</a></li>
+          <li><a href="#family" data-line="family">Family Toolkit</a></li>
+        </ul>
       </div>
-      <div class="contact-info">
-        <p>Email: edstartusa@gmail.com</p>
-        <p>Phone: (206) 683-3644</p>
+    </section>
+
+    <div class="section wrap">
+      <section class="line-section" id="planning" data-line="planning" aria-labelledby="planning-title">
+        <h2 id="planning-title">Course Planning</h2>
+        <p>Choosing classes, planning all four years of high school, and staying on track to graduate.</p>
+        <ul class="guide-list">
+          <li class="guide">
+            <a href="Articles/middle-school-math-pathways.html">
+              <span class="guide-meta"><time datetime="2026-08-18">August 18, 2026</time></span>
+              <span class="guide-title">Middle School Math Pathways: Why 6th–8th Grade Placement Matters</span>
+              <span class="guide-summary">How middle school math courses lead to high school math, what compacted math means, and how placement is decided. Includes example math paths and tips for asking about a change.</span>
+            </a>
+          </li>
+          <li class="guide">
+            <a href="Articles/four-year-high-school-plan.html">
+              <span class="guide-meta"><time datetime="2026-04-14">April 14, 2026</time></span>
+              <span class="guide-title">How to Build a Four-Year High School Plan</span>
+              <span class="guide-summary">Washington’s 24-credit graduation requirements, the High School and Beyond Plan, and graduation pathways. Includes an example four-year plan and steps to update it each year.</span>
+            </a>
+          </li>
+          <li class="guide">
+            <a href="Articles/choosing-9th-grade-courses.html">
+              <span class="guide-meta"><time datetime="2026-01-13">January 13, 2026</time></span>
+              <span class="guide-title">Choosing 9th Grade Courses: A Step-by-Step Guide</span>
+              <span class="guide-summary">A step-by-step guide to choosing 9th grade classes, from reading the course catalog to balancing the workload. Covers when registration happens, how credits work, and world language and arts choices.</span>
+            </a>
+          </li>
+          <li class="guide">
+            <a href="Articles/wa-graduation.html">
+              <span class="guide-meta"><time datetime="2025-07-08">July 8, 2025</time></span>
+              <span class="guide-title">Washington Graduation Guide</span>
+              <span class="guide-summary">Track Core 24 credits, pathway options, and district tips to stay on course to graduate.</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="line-section" id="pathways" data-line="pathways" aria-labelledby="pathways-title">
+        <h2 id="pathways-title">Academic Pathways</h2>
+        <p>College credit in high school, choice schools, advanced programs, and credits for the languages you already speak.</p>
+        <ul class="guide-list">
+          <li class="guide">
+            <a href="Articles/highly-capable-programs.html">
+              <span class="guide-meta"><time datetime="2026-11-17">November 17, 2026</time></span>
+              <span class="guide-title">Highly Capable Programs: How Referral and Testing Work</span>
+              <span class="guide-summary">How Washington schools find highly capable students through universal screening, referrals, and multiple measures, plus fairness rules for English learners and how families can appeal.</span>
+            </a>
+          </li>
+          <li class="guide">
+            <a href="Articles/dual-credit-options.html">
+              <span class="guide-meta"><time datetime="2026-03-24">March 24, 2026</time></span>
+              <span class="guide-title">Dual Credit in Washington: AP, CiHS, Running Start, and CTE Compared</span>
+              <span class="guide-summary">Compare four ways to earn college credit in Washington high schools: Advanced Placement, College in the High School, Running Start, and CTE Dual Credit. See where each class happens, what it costs, and how to choose.</span>
+            </a>
+          </li>
+          <li class="guide">
+            <a href="Articles/running-start.html">
+              <span class="guide-meta"><time datetime="2026-02-10">February 10, 2026</time></span>
+              <span class="guide-title">Running Start: College Classes in 11th and 12th Grade</span>
+              <span class="guide-summary">Running Start lets Washington students in 11th and 12th grade take college classes for high school and college credit without paying tuition. Learn who can join, what families still pay for, and how to apply.</span>
+            </a>
+          </li>
+          <li class="guide">
+            <a href="Articles/seal-of-biliteracy.html">
+              <span class="guide-meta"><time datetime="2025-12-09">December 9, 2025</time></span>
+              <span class="guide-title">The Seal of Biliteracy and World Language Credits by Test</span>
+              <span class="guide-summary">Students who know a language other than English, including a home language, can earn high school world language credits by test. Learn how these credits connect to the Washington State Seal of Biliteracy and how to get started.</span>
+            </a>
+          </li>
+          <li class="guide">
+            <a href="Articles/choice-option-schools.html">
+              <span class="guide-meta"><time datetime="2025-09-24">September 24, 2025</time></span>
+              <span class="guide-title">Choice &amp; Option Schools</span>
+              <span class="guide-summary">See LWSD and Bellevue choice themes, lottery steps, timelines, and transportation tips.</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="line-section" id="activities" data-line="activities" aria-labelledby="activities-title">
+        <h2 id="activities-title">Testing &amp; Extracurriculars</h2>
+        <p>Tests, competitions, summer programs, and activities outside the classroom.</p>
+        <ul class="guide-list">
+          <li class="guide">
+            <a href="Articles/psat-sat-act.html">
+              <span class="guide-meta"><time datetime="2026-10-06">October 6, 2026</time></span>
+              <span class="guide-title">PSAT, SAT, and ACT: What Washington Students Should Know</span>
+              <span class="guide-summary">What the PSAT, SAT, and ACT are, when students take them, and how UW, WSU, and WWU use scores. Also covers fee waivers, free official practice, and whether to submit scores.</span>
+            </a>
+          </li>
+          <li class="guide">
+            <a href="Articles/student-competitions.html">
+              <span class="guide-meta"><time datetime="2026-09-15">September 15, 2026</time></span>
+              <span class="guide-title">Student Competitions: DECA, FBLA, HOSA, TSA, and More</span>
+              <span class="guide-summary">What DECA, FBLA, HOSA, and TSA focus on, how students join through a school chapter, and how the competition season works in Washington. Includes a comparison table and what to do if your school has no chapter.</span>
+            </a>
+          </li>
+          <li class="guide">
+            <a href="Articles/success-stories.html">
+              <span class="guide-meta"><time datetime="2026-06-09">June 9, 2026</time></span>
+              <span class="guide-title">When Your School Doesn't Offer It: Finding Programs Outside School</span>
+              <span class="guide-summary">When a school doesn’t offer the program a student wants, there are other paths. Where to look outside school, how to find a mentor safely, and how to start a project or club.</span>
+            </a>
+          </li>
+          <li class="guide">
+            <a href="Articles/summer-programs-seattle.html">
+              <span class="guide-meta"><time datetime="2026-03-03">March 3, 2026</time></span>
+              <span class="guide-title">Summer Programs Around Seattle: Finding Free and Low-Cost Options</span>
+              <span class="guide-summary">Late winter is the time to plan summer. Free and low-cost options near Seattle, including paid city internships, Upward Bound, and library programs, plus how to judge a program and find fee help.</span>
+            </a>
+          </li>
+          <li class="guide">
+            <a href="Articles/extracurriculars.html">
+              <span class="guide-meta"><time datetime="2025-09-05">September 5, 2025</time></span>
+              <span class="guide-title">Extracurriculars Guide</span>
+              <span class="guide-summary">Find advice for picking activities, balancing time, and tapping local programs.</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="line-section" id="family" data-line="family" aria-labelledby="family-title">
+        <h2 id="family-title">Family Toolkit</h2>
+        <p>Practical help for families, especially if you are new to U.S. schools.</p>
+        <ul class="guide-list">
+          <li class="guide">
+            <a href="Articles/paying-for-college-wa.html">
+              <span class="guide-meta"><time datetime="2026-10-27">October 27, 2026</time></span>
+              <span class="guide-title">Paying for College in Washington: FAFSA, WASFA, and the Washington College Grant</span>
+              <span class="guide-summary">How the Washington College Grant works, whether to file the FAFSA or the WASFA, and when the 2027–28 forms opened. Includes a 12th grade timeline and places to get free help.</span>
+            </a>
+          </li>
+          <li class="guide">
+            <a href="Articles/immigrant-families.html">
+              <span class="guide-meta"><time datetime="2026-07-21">July 21, 2026</time></span>
+              <span class="guide-title">New to Washington Schools: A First-Month Checklist for Families</span>
+              <span class="guide-summary">Enrollment documents, your child’s right to attend school regardless of immigration status, English language support, interpreters, and school meals, in one first-month checklist.</span>
+            </a>
+          </li>
+          <li class="guide">
+            <a href="Articles/college-bound-scholarship.html">
+              <span class="guide-meta"><time datetime="2026-05-05">May 5, 2026</time></span>
+              <span class="guide-title">College Bound Scholarship: Who Qualifies and How Enrollment Works</span>
+              <span class="guide-summary">College Bound helps students from low-income families pay for college, and eligible public school students are now enrolled automatically. Learn who qualifies, what private school and homeschool families must do, and what students need to do to keep the scholarship.</span>
+            </a>
+          </li>
+          <li class="guide">
+            <a href="Articles/tools-success.html">
+              <span class="guide-meta"><time datetime="2025-11-12">November 12, 2025</time></span>
+              <span class="guide-title">Free Study Help in King County: Libraries, Tutoring, and Online Tools</span>
+              <span class="guide-summary">Free homework help at King County and Seattle libraries, online tutoring with a library card or student ID, Khan Academy, and help at school, plus how to get a free library card.</span>
+            </a>
+          </li>
+          <li class="guide">
+            <a href="Articles/how-us-schools-work.html">
+              <span class="guide-meta"><time datetime="2025-10-10">October 10, 2025</time></span>
+              <span class="guide-title">How U.S. Schools Work</span>
+              <span class="guide-summary">Understand credits, schedules, and key supports in Washington middle and high schools.</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="wrap cta-inner">
+        <h2 id="cta-title">Can’t find your question?</h2>
+        <p>Ask us directly. Our 1-on-1 advising is free, and our webinars have live Q&amp;A.</p>
+        <div class="cta-actions">
+          <a class="btn" href="Involved.html#advising">Request 1-on-1 advising</a>
+          <a class="btn btn-outline" href="Event.html#upcoming">Sign up for webinars</a>
+        </div>
       </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">
+          <img src="favicon.png" alt="" width="36" height="36">
+          <span class="brand-name"><span class="brand-ed">Ed</span>Start</span>
+        </a>
+        <p>Free, student-led K–12 academic advising and educational-opportunity resource for students and families navigating the U.S. school system.</p>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-head">Explore</h2>
+        <ul>
+          <li><a href="Blog.html">Guides</a></li>
+          <li><a href="Event.html">Webinars and seminars</a></li>
+          <li><a href="About.html">About us</a></li>
+          <li><a href="Involved.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-head">Get help</h2>
+        <ul>
+          <li><a href="Involved.html#advising">Request 1-on-1 advising</a></li>
+          <li><a href="https://chat.whatsapp.com/Ja4JeRQtuEE89LwHz5mgVJ?mode=wwt" target="_blank" rel="noopener">Get webinar updates on WhatsApp</a></li>
+          <li><a href="Involved.html#volunteer">Volunteer with us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-head">Contact</h2>
+        <ul>
+          <li><a href="mailto:edstartusa@gmail.com">edstartusa@gmail.com</a></li>
+          <li><a href="tel:+12066833644">(206) 683-3644</a></li>
+          <li>Redmond, Washington</li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-base">
+      <p>EdStart is a free, student-led initiative. Our guides share general information, so please confirm details with your school or district.</p>
     </div>
   </footer>
-  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-  <script>
-    AOS.init({ once: true });
-  </script>
 </body>
 </html>

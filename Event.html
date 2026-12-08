@@ -3,115 +3,141 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Events</title>
-  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;600&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="Styles/Event.css">
-  <link rel="icon" href="favicon.png" type="image/x-icon">
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-FMWZY0BXZG"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+  <title>Webinars and Seminars | EdStart</title>
+  <meta name="description" content="Free live webinars and in-person seminars on Washington school options, with time for your questions.">
+  <link rel="icon" href="favicon1.png" type="image/png">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,400..700;1,400..700&family=Besley:ital,wght@0,500..800;1,500..700&display=swap">
+  <link rel="stylesheet" href="Styles/site.css">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FMWZY0BXZG"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
 
-  gtag('config', 'G-FMWZY0BXZG');
-</script>
+    gtag('config', 'G-FMWZY0BXZG');
+  </script>
+  <script src="site.js" defer></script>
 </head>
 <body>
-  <!-- Navbar Section -->   
-  <header class="navbar">
-    <div class="navbar-container">
-        <div class="edlogo">
-            <a href="index.html"><img src="favicon.png" alt="EdStart Logo" /></a>
-            <a href="index.html" class="logo-text">
-              <span class="ed"><b>Ed</b></span><span class="start">Start</span>
-            </a>
-        </div>
-        
-        <nav>
-          <ul class="nav-links">
-            <li><a href="About.html">Mission</a></li>
-            <li><a href="Event.html">Webinars</a></li>
-            
-            <li><a href="Blog.html">Articles</a></li>
-            <li><a href="Involved.html">Join Us</a></li>
-          </ul>
-        </nav>
-      </div>
-      
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <img src="favicon.png" alt="" width="40" height="40">
+        <span class="brand-name"><span class="brand-ed">Ed</span>Start</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="Blog.html">Guides</a></li>
+          <li><a href="Event.html" aria-current="page">Webinars</a></li>
+          <li><a href="About.html">About</a></li>
+          <li><a href="Involved.html">Contact</a></li>
+        </ul>
+        <a class="btn btn-small" href="Involved.html#advising">Request advising</a>
+      </nav>
+    </div>
   </header>
-    <div class="container">
-        
-        <div class="content">
-           
-            <h1 class="gradient-text">Course Selection Webinar</h1>
-            <div class="time">
 
-                <div>
-                  <p id="days" class="para">00</p>
-                  <span class="below">Days</span>
-                </div>
-                <div>
-                  <p id="hours" class="para">00</p>
-                  <span class="below">Hours</span>
-                </div>
-                <div>
-                  <p id="minutes" class="para">00</p>
-                  <span class="below">Minutes</span>
-                  </div>
-                  <div>
-                    <p id="seconds" class="para">00</p>
-                    <span class="below">Seconds</span>
-                  </div>
+  <main id="main">
+    <section class="page-head" aria-labelledby="page-title">
+      <div class="wrap">
+        <h1 id="page-title">Webinars and seminars</h1>
+        <p class="lede">Live, local, and free. We explain the school decisions coming up next, then answer your questions.</p>
+      </div>
+    </section>
 
-            </div>
-            <button type="button" class="button" onclick="window.open('https://chat.whatsapp.com/Ja4JeRQtuEE89LwHz5mgVJ?mode=wwt', '_blank');">More Info</button>
-
+    <section class="section" aria-labelledby="upcoming-title" id="upcoming">
+      <div class="wrap split split-wide">
+        <div>
+          <h2 id="upcoming-title">Live webinars</h2>
+          <div class="prose-block">
+            <p>Our webinars are real-time sessions on Google Meet. We time them to the school calendar and keep them accurate for Washington school districts, including Lake Washington School District and its neighbors.</p>
+            <p>Every session ends with live Q&amp;A, so you can ask about your own student. So far we have hosted 8 live webinars with 1,200+ total attendees. Past sessions include our Course Selection Webinar.</p>
+          </div>
         </div>
-        <img src="rocket.png" alt="Rocket" class="rocket">
-    </div>
+        <div class="panel">
+          <h3>Get the next webinar invite</h3>
+          <p>We share webinar dates and links in our WhatsApp community first. Join to hear about the next session, or email us to ask what is coming up.</p>
+          <div class="actions">
+            <a class="btn" href="https://chat.whatsapp.com/Ja4JeRQtuEE89LwHz5mgVJ?mode=wwt" target="_blank" rel="noopener">Join our WhatsApp community</a>
+            <a class="btn btn-outline" href="mailto:edstartusa@gmail.com?subject=Upcoming%20webinars">Email us</a>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<script>
-  var countdown= new Date("March 1, 2025 7:00:00").getTime();
-  var x= setInterval(function(){
-    var now= new Date().getTime();
-    var distance= countdown-now;
-    var days= Math.floor(distance/(1000*60*60*24));
-    var hours= Math.floor((distance%(1000*60*60*24))/(1000*60*60));
-    var minutes= Math.floor((distance%(1000*60*60))/(1000*60));
-    var seconds= Math.floor((distance%(1000*60))/1000);
-    document.getElementById("days").innerHTML= days;
-    document.getElementById("hours").innerHTML= hours;
-    document.getElementById("minutes").innerHTML= minutes;
-    document.getElementById("seconds").innerHTML= seconds;
+    <section class="section section-alt" aria-labelledby="seminars-title" id="seminars">
+      <div class="wrap split split-wide">
+        <div>
+          <h2 id="seminars-title">In-person seminars</h2>
+          <div class="prose-block">
+            <p>Our in-person seminars are large community presentations on course selection, academic pathways, and local competitions.</p>
+            <p>About 1,100 people attended our in-person seminar. Together with our webinars, our live events have reached about 2,300 attendees.</p>
+            <p>Want us to present to your school or community group? Email <a href="mailto:edstartusa@gmail.com?subject=Seminar%20request">edstartusa@gmail.com</a>.</p>
+          </div>
+        </div>
+        <figure class="figure">
+          <img src="event-stage-audience.jpg" width="1600" height="900" loading="lazy" alt="Three EdStart presenters on a theater stage beside a large screen, with the audience in the foreground.">
+          <figcaption>An EdStart presentation on stage.</figcaption>
+        </figure>
+      </div>
+    </section>
 
-    if (distance<0){
-      clearInterval(x);
-      document.getElementById("days").innerHTML= "00";
-      document.getElementById("hours").innerHTML= "00";
-      document.getElementById("minutes").innerHTML= "00";
-      document.getElementById("seconds").innerHTML= "00";
-    }
-  },1000);
-</script>
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="wrap cta-inner">
+        <h2 id="cta-title">Can’t wait for the next session?</h2>
+        <p>Read our free guides now, or ask us your question in a free 1-on-1 session.</p>
+        <div class="cta-actions">
+          <a class="btn" href="Blog.html">Browse the guides</a>
+          <a class="btn btn-outline" href="Involved.html#advising">Request 1-on-1 advising</a>
+        </div>
+      </div>
+    </section>
+  </main>
 
-<footer>
-  <div class="footer-container">
-    <div class="social-icons">
-      <a href="https://www.instagram.com/edstart_usa/"><img src="instagram.png" alt="Instagram"></a>
-      <a href="https://www.youtube.com/channel/UCXeUFy6_NJO47eX6FBLMARg"><img src="youtube.png" alt="YouTube"></a>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">
+          <img src="favicon.png" alt="" width="36" height="36">
+          <span class="brand-name"><span class="brand-ed">Ed</span>Start</span>
+        </a>
+        <p>Free, student-led K–12 academic advising and educational-opportunity resource for students and families navigating the U.S. school system.</p>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-head">Explore</h2>
+        <ul>
+          <li><a href="Blog.html">Guides</a></li>
+          <li><a href="Event.html">Webinars and seminars</a></li>
+          <li><a href="About.html">About us</a></li>
+          <li><a href="Involved.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-head">Get help</h2>
+        <ul>
+          <li><a href="Involved.html#advising">Request 1-on-1 advising</a></li>
+          <li><a href="https://chat.whatsapp.com/Ja4JeRQtuEE89LwHz5mgVJ?mode=wwt" target="_blank" rel="noopener">Get webinar updates on WhatsApp</a></li>
+          <li><a href="Involved.html#volunteer">Volunteer with us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-head">Contact</h2>
+        <ul>
+          <li><a href="mailto:edstartusa@gmail.com">edstartusa@gmail.com</a></li>
+          <li><a href="tel:+12066833644">(206) 683-3644</a></li>
+          <li>Redmond, Washington</li>
+        </ul>
+      </div>
     </div>
-    <div class="contact-info">
-      <p>Email: edstartusa@gmail.com</p>
-      <p>Phone: (206) 683-3644</p>
+    <div class="wrap footer-base">
+      <p>EdStart is a free, student-led initiative. Our guides share general information, so please confirm details with your school or district.</p>
     </div>
-  </div>
-</footer>
-<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-<script>
-  AOS.init({ once: true });
-</script>
+  </footer>
 </body>
 </html>

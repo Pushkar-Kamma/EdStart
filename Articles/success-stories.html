@@ -3,139 +3,232 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Success Stories - EdStart</title>
-  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;600&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../Styles/Articles.css">
-  <link rel="icon" href="favicon.png" type="image/x-icon">
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <title>When Your School Doesn't Offer It: Finding Programs Outside School | EdStart</title>
+  <meta name="description" content="If your school lacks a program your child wants, learn where to look outside school, how to find a mentor safely, and how to start a club.">
+  <link rel="icon" href="../favicon1.png" type="image/png">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,400..700;1,400..700&family=Besley:ital,wght@0,500..800;1,500..700&display=swap">
+  <link rel="stylesheet" href="../Styles/site.css">
   <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-FMWZY0BXZG"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FMWZY0BXZG"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
 
-  gtag('config', 'G-FMWZY0BXZG');
-</script>
+    gtag('config', 'G-FMWZY0BXZG');
+  </script>
+  <script src="../site.js" defer></script>
 </head>
 <body>
-  <!-- Navbar Section -->   
-  <header class="navbar">
-    <div class="navbar-container">
-        <div class="edlogo">
-            <a href="../index.html"><img src="../logo1.png" alt="EdStart Logo" /></a>
-        </div>
-        <nav>
-          <ul class="nav-links">
-            <li><a href="../index.html">Home</a></li>
-            <li><a href="../About.html">About Us</a></li>
-            <li><a href="../Event.html">Events</a></li>
-            <li><a href="../Involved.html">Join Us</a></li>
-            <li><a href="../Blog.html">Articles</a></li>
-          </ul>
-        </nav>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html">
+        <img src="../favicon.png" alt="" width="40" height="40">
+        <span class="brand-name"><span class="brand-ed">Ed</span>Start</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="../Blog.html">Guides</a></li>
+          <li><a href="../Event.html">Webinars</a></li>
+          <li><a href="../About.html">About</a></li>
+          <li><a href="../Involved.html">Contact</a></li>
+        </ul>
+        <a class="btn btn-small" href="../Involved.html#advising">Request advising</a>
+      </nav>
     </div>
   </header>
 
-  <!-- Modified Hero Section -->
-  <section class="hero">
-    <div class="hero-content">
-      <h1 data-aos="zoom-in" data-aos-duration="500"><b>Success <span class="accent">Stories</span></b></h1>
-      <h2 data-aos="zoom-in" data-aos-duration="500" data-aos-delay="100">Inspiring Educational Journeys</h2>
-    </div>
-  </section>
+  <main id="main">
+    <article class="article" data-line="activities">
+      <header class="article-head">
+        <div class="wrap">
+          <nav class="crumbs" aria-label="Breadcrumb">
+            <a href="../Blog.html">Guides</a>
+            <span aria-hidden="true">/</span>
+            <a href="../Blog.html#activities">Testing &amp; Extracurriculars</a>
+          </nav>
+          <h1>When Your School Doesn't Offer It: Finding Programs Outside School</h1>
+          <p class="dek">One student's robotics story shows what is possible. This guide covers where to find programs outside school, how to connect with a mentor safely, and how to start your own project or club.</p>
+          <p class="byline">
+            <span class="line-tag" data-line="activities">Testing &amp; Extracurriculars</span>
+            <time datetime="2026-06-09">June 9, 2026</time>
+            <span>6 min read</span>
+          </p>
+        </div>
+      </header>
 
-  <!-- Article Content Section -->
-  <style>
-    .article-content {
-      max-width: 800px;
-      margin: 50px auto;
-      padding: 0 20px;
-    }
-    .article-content h2 {
-      color: #004D99;
-      margin-bottom: 20px;
-      font-family: 'Merriweather', serif;
-    }
-    .article-content p {
-      margin-bottom: 20px;
-      line-height: 1.8;
-    }
-    .success-story {
-      background: #f8f9fa;
-      padding: 25px;
-      border-radius: 10px;
-      margin: 30px 0;
-      border-left: 4px solid #1A73E8;
-    }
-    article{
-      background:linear-gradient(135deg, #FFECB3, #FFD54F);
-      border-radius: 50px;
-      padding:5vh;
-      border-radius: 0px;
-    }
-    .article-content{
-      background-color: #ffdc9f;
-      border-radius: 50px;
-    }
-    article h2{
-      text-align: center;
-    }
-    .success-story{
-      background-color: #fde699;
-    }
-  </style>
-  
-  <article>
-  <div class="article-content">
-    <h2>Transforming Lives Through Education</h2>
-    
-    <p>At EdStart, every student's journey is unique and inspiring. Here are some remarkable stories of students who have overcome challenges and achieved their educational goals with our support:</p>
+      <div class="wrap article-layout">
+        <nav class="toc" aria-labelledby="toc-title">
+          <p class="toc-title" id="toc-title">On this page</p>
+          <ol>
+            <li><a href="#where-to-look">Where to look for programs outside school</a></li>
+            <li><a href="#mentor-safety">Finding a mentor safely</a></li>
+            <li><a href="#start-your-own">Starting your own project or club</a></li>
+            <li><a href="#steps">Step by step: from interest to action</a></li>
+            <li><a href="#questions">Questions to ask your school</a></li>
+          </ol>
+        </nav>
 
-    <div class="success-story">
-      <h3>Maria's Journey to Medical School</h3>
-      <p>Maria, a first-generation college student, joined our program during her sophomore year of high school. Through our college preparation programs and mentorship support, she successfully gained admission to pre-med programs at multiple universities. Today, she's pursuing her dream of becoming a doctor at Stanford Medical School.</p>
-    </div>
+        <div class="article-main">
+          <aside class="keyfacts" aria-labelledby="keyfacts-title">
+            <h2 id="keyfacts-title">At a glance</h2>
+            <ul>
+              <li><strong>Where to look:</strong> Libraries, city programs, colleges, and established youth programs</li>
+              <li><strong>For young entrepreneurs:</strong> Some programs teach high school students to build and pitch a startup</li>
+              <li><strong>For robotics:</strong> Look for a nearby team or start one with adult coaches</li>
+              <li><strong>Mentor safety:</strong> Keep a parent or guardian involved and use established programs</li>
+              <li><strong>Starting a club:</strong> School clubs usually need a staff advisor</li>
+            </ul>
+          </aside>
 
-    <div class="success-story">
-      <h3>The Ahmed Family's Educational Journey</h3>
-      <p>When the Ahmed family arrived from Syria, they faced numerous challenges in adapting to the American education system. Through our language support and cultural integration programs, all three Ahmed children have excelled in their studies. The eldest is now studying computer science at the University of Washington.</p>
-    </div>
+          <div class="prose">
+            <p class="lead">Here is a real EdStart story. A student from Rainier Beach was interested in robotics, but his school didn't offer a robotics program. EdStart connected him with TiE Young Entrepreneurs and a mentor. His team placed 3rd in the pitch competition, and he went on to build multiple robotics projects.</p>
+            <p>TiE Young Entrepreneurs (TYE) is a program from TiE, a global entrepreneurship organization. It teaches high school students how to build and pitch a startup. His story shows that a missing program at school does not have to stop a student. This guide shows where to look outside school, how to find a mentor safely, and how to start something of your own.</p>
 
-    <div class="success-story">
-      <h3>David's Path to Engineering</h3>
-      <p>David struggled with mathematics until he joined our tutoring program. With dedicated support and personalized attention, he not only improved his grades but discovered his passion for engineering. He's now pursuing his degree in mechanical engineering and mentoring younger students in our program.</p>
-    </div>
+            <h2 id="where-to-look">Where to look for programs outside school</h2>
+            <p>Start with places that already serve young people in your area. Here are five kinds to check.</p>
+            <h3>Youth entrepreneurship programs</h3>
+            <p>TYE Seattle is a full school-year course for students in grades 9–12 in Washington. Students form teams of four, build a startup idea using customer feedback, and work with mentors. The year ends with a pitch competition, and winning teams can advance to the TYE Global Finals.</p>
+            <p>In 2025, the application deadline was in September and classes began in October. Check the <a href="https://seattle.tie.org/tye/" target="_blank" rel="noopener">TYE Seattle page</a> in late summer for the next group of students, and ask about any costs before you apply.</p>
+            <h3>Robotics teams</h3>
+            <p>FIRST is a global robotics program, and FIRST Washington supports teams across the state. FIRST LEGO League serves students from kindergarten through 8th grade. FIRST Tech Challenge serves grades 7–12, and the FIRST Robotics Competition serves high school students. Adult coaches and mentors guide each team.</p>
+            <p>If your school has no team, the <a href="https://firstwa.org/resources/" target="_blank" rel="noopener">FIRST Washington resources page</a> suggests checking its team map for a team near you, asking whether a nearby school's team takes students from other schools, or starting a team yourself. Teams often welcome help from parents with skills like project planning or graphic design, so ask how families can help.</p>
+            <h3>Libraries</h3>
+            <p>Libraries offer free programs for teens. The King County Library System offers free teen programs, and some of its libraries have makerspaces where you can use tools and materials to build things. The Seattle Public Library posts free teen classes and events on its teen calendar.</p>
+            <h3>College programs</h3>
+            <p>Colleges sometimes run programs for school-age students. Washington MESA (Mathematics, Engineering, Science Achievement), run by the University of Washington, offers free programs in science, technology, engineering, and math for middle and high school students. It focuses on students who are low-income or will be the first in their family to go to college.</p>
+            <h3>City programs</h3>
+            <p>The City of Seattle's Seattle Youth Employment Program offers paid summer internships and a school-year program that pays stipends while students build job skills. It serves young people ages 16–24 who live in Seattle or attend Seattle Public Schools or one of the Seattle Colleges, with household income at or below 80 percent of the area median income.</p>
 
-    <h2>Impact in Numbers</h2>
-    <p>Our success stories reflect our commitment to educational excellence:
-    - 90% of our students graduate high school
-    - 75% pursue higher education
-    - 80% are first-generation college students
-    - 95% report improved academic confidence</p>
+            <h2 id="mentor-safety">Finding a mentor safely</h2>
+            <p>A mentor is an adult with experience who gives advice and feedback. A good mentor can help a student set goals, solve problems, and meet other people in the field. It is safer to find one through an established program than through a stranger online.</p>
+            <p>Mentors often come through structured programs, like the mentors in TYE Seattle or the adult coaches on a FIRST team. Teachers, counselors, and librarians can also point students to people in a field.</p>
+            <p>Established programs often have rules to protect students. FIRST, for example, has Youth Protection requirements for adult mentors on registered teams.</p>
+            <ul class="checklist">
+              <li>Keep a parent or guardian involved from the start. They should know the mentor's name, how to reach them, and what the program is.</li>
+              <li>Meet in public or group settings, such as a library, a school, or a program event.</li>
+              <li>Use the program's approved ways to communicate, and include a parent in messages when you can.</li>
+              <li>Never share passwords, money, or private family information with a mentor.</li>
+              <li>Trust your instincts. If something feels wrong, stop and tell a trusted adult.</li>
+            </ul>
 
-    <h2>Join Our Community</h2>
-    <p>These success stories are just a few examples of the impact we're making. Whether you're a student looking for support or a volunteer wanting to make a difference, we invite you to become part of our growing community of achievers.</p>
-    <b></b>
-  </div>
-</article>
-  <!-- Footer Section -->
-  <footer>
-    <div class="footer-container">
-      <div class="social-icons">
-        <a href="https://www.instagram.com/edstart_usa/"><img src="../instagram.png" alt="Instagram"></a>
-        <a href="https://www.youtube.com/channel/UCXeUFy6_NJO47eX6FBLMARg"><img src="../youtube.png" alt="YouTube"></a>
+            <h2 id="start-your-own">Starting your own project or club</h2>
+            <p>Sometimes the best option is to build something yourself. A personal project shows curiosity and follow-through, and it can grow into a club, a competition entry, or a portfolio.</p>
+            <h3>A personal project</h3>
+            <p>Start small and pick one clear goal. Example: build a simple robot that follows a line on the floor. Keep notes and photos of each step, including what did not work. That record helps when you apply for programs or talk with a mentor.</p>
+            <p>When the project is ready, share it. A science fair, a library event, or a student competition gives students a deadline, an audience, and feedback.</p>
+            <h3>A school club</h3>
+            <p>To start a club at school, you will usually need a staff advisor and approval from the school. In many districts, clubs are part of the Associated Student Body (ASB), the official student organization for school activities. Seattle Public Schools policy, for example, says every group connected to the ASB must have an advisor.</p>
+            <p>Ask the activities office or ASB advisor how the process works at your school. Bring a short plan: the club's purpose, a few interested students, and how often you would meet. A robotics club could even grow into a FIRST team.</p>
+            <div class="callout callout-tip">
+              <p class="callout-title">You do not need to be an expert</p>
+              <p>Parents and guardians do not need to know robotics or business to help. You can ask questions, help plan transportation, read program rules together, and come to first meetings.</p>
+            </div>
+
+            <h2 id="steps">Step by step: from interest to action</h2>
+            <ol class="steps">
+              <li><strong>Name the interest.</strong> Write down what your student wants to learn or do, such as robotics, business, art, or health care.</li>
+              <li><strong>Ask the school first.</strong> A teacher or counselor may know about a club, class, or outside program you have not heard of.</li>
+              <li><strong>Search outside school.</strong> Check library calendars, city programs, colleges, and organizations like FIRST Washington or TYE Seattle.</li>
+              <li><strong>Check the details together.</strong> Look at age or grade rules, cost, schedule, transportation, and who runs the program.</li>
+              <li><strong>Apply or reach out.</strong> Follow the program's application steps, and have a parent or guardian join any first meeting.</li>
+              <li><strong>Keep going and keep records.</strong> Save photos, notes, and results. They help your student explain what they did and what they learned.</li>
+            </ol>
+
+            <h2 id="questions">Questions to ask your school</h2>
+            <ul class="checklist">
+              <li>Does our school have a club or class related to my student's interest?</li>
+              <li>Where does the school share information about programs outside school?</li>
+              <li>How does a student start a new club, and who can be the advisor?</li>
+              <li>Can my student use school space or equipment for a project?</li>
+              <li>Can a teacher write a recommendation for an outside program?</li>
+              <li>Can a counselor help us check whether an outside program is trustworthy?</li>
+            </ul>
+          </div>
+
+          <section class="sources" aria-labelledby="sources-title">
+            <h2 id="sources-title">Sources and official pages</h2>
+            <ul>
+              <li><a href="https://www.seattleschools.org/about/school-board/policies/3510-associated-student-bodies/" target="_blank" rel="noopener">Policy 3510: Associated Student Bodies</a>, Seattle Public Schools</li>
+              <li><a href="https://www.seattle.gov/human-services/services-and-programs/youth-and-young-adults/seattle-youth-employment-program" target="_blank" rel="noopener">Seattle Youth Employment Program</a>, City of Seattle Human Services Department</li>
+              <li><a href="https://kcls.org/teens/" target="_blank" rel="noopener">Teens</a>, King County Library System</li>
+              <li><a href="https://www.washington.edu/omad/washington-mesa/frequently-asked-questions/" target="_blank" rel="noopener">Washington MESA Frequently Asked Questions</a>, University of Washington</li>
+              <li><a href="https://seattle.tie.org/tye/" target="_blank" rel="noopener">TiE Young Entrepreneurs (TYE) Seattle</a>, TiE Seattle</li>
+              <li><a href="https://firstwa.org/resources/" target="_blank" rel="noopener">Resources</a>, FIRST Washington</li>
+              <li><a href="https://firstwa.org/about-ftc/" target="_blank" rel="noopener">About FTC</a>, FIRST Washington</li>
+            </ul>
+            <p class="sources-note">Programs, rules, and deadlines can change. Please confirm details with your school or the official page before you decide.</p>
+          </section>
+        </div>
       </div>
-      <div class="contact-info">
-        <p>Email: edstartusa@gmail.com</p>
-        <p>Phone: (206) 683-3644</p>
+
+      <nav class="related" aria-labelledby="related-title">
+        <div class="wrap">
+          <h2 id="related-title">Keep reading</h2>
+          <ul class="related-list">
+            <li><a href="student-competitions.html"><span class="line-tag" data-line="activities">Testing &amp; Extracurriculars</span><span class="related-title">Student Competitions: DECA, FBLA, HOSA, TSA, and More</span></a></li>
+            <li><a href="summer-programs-seattle.html"><span class="line-tag" data-line="activities">Testing &amp; Extracurriculars</span><span class="related-title">Summer Programs Around Seattle: Finding Free and Low-Cost Options</span></a></li>
+            <li><a href="extracurriculars.html"><span class="line-tag" data-line="activities">Testing &amp; Extracurriculars</span><span class="related-title">Extracurriculars Guide</span></a></li>
+          </ul>
+        </div>
+      </nav>
+    </article>
+
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="wrap cta-inner">
+        <h2 id="cta-title">Still have questions?</h2>
+        <p>Our 1-on-1 advising is free. Tell us your student's grade, school, and what you are trying to decide, and we will help you find a clear starting point.</p>
+        <div class="cta-actions">
+          <a class="btn" href="../Involved.html#advising">Request 1-on-1 advising</a>
+          <a class="btn btn-outline" href="../Blog.html">Browse all guides</a>
+        </div>
       </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../index.html">
+          <img src="../favicon.png" alt="" width="36" height="36">
+          <span class="brand-name"><span class="brand-ed">Ed</span>Start</span>
+        </a>
+        <p>Free, student-led K–12 academic advising and educational-opportunity resource for students and families navigating the U.S. school system.</p>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-head">Explore</h2>
+        <ul>
+          <li><a href="../Blog.html">Guides</a></li>
+          <li><a href="../Event.html">Webinars and seminars</a></li>
+          <li><a href="../About.html">About us</a></li>
+          <li><a href="../Involved.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-head">Get help</h2>
+        <ul>
+          <li><a href="../Involved.html#advising">Request 1-on-1 advising</a></li>
+          <li><a href="https://chat.whatsapp.com/Ja4JeRQtuEE89LwHz5mgVJ?mode=wwt" target="_blank" rel="noopener">Get webinar updates on WhatsApp</a></li>
+          <li><a href="../Involved.html#volunteer">Volunteer with us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-head">Contact</h2>
+        <ul>
+          <li><a href="mailto:edstartusa@gmail.com">edstartusa@gmail.com</a></li>
+          <li><a href="tel:+12066833644">(206) 683-3644</a></li>
+          <li>Redmond, Washington</li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-base">
+      <p>EdStart is a free, student-led initiative. Our guides share general information, so please confirm details with your school or district.</p>
     </div>
   </footer>
-  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-  <script>
-    AOS.init({ once: true });
-  </script>
 </body>
 </html>
